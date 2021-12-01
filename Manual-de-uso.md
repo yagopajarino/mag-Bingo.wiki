@@ -1,1 +1,9 @@
-Aca comienza el manual de usuario
+# Instalación
+
+
+
+# Bingo numérico
+
+
+
+# Bingo musical
