@@ -9,6 +9,12 @@ Clonar los archivos del repositorio en una carpeta local
 git clone https://github.com/yagopajarino/mag-Bingo.git
 ```
 
+Instalar las librerías y dependencias:
+```
+pip install -r requirements.txt
+```
+
+
 # Bingo numérico
 
 Para crear un tablero de por ejemplo 90 números:
