@@ -51,9 +51,9 @@ Es necesario rescatar del link de compartido de la playlist el id de la misma, q
 ## Generación del listado de canciones
 Lo siguiente es:
 1. Ir a https://developer.spotify.com/console/get-playlist-tracks/
-2. Completar playlist_id con el id de la playlist conseguido en el paso anterior, en el ejemplo `playlist_id = 6kSIoB0kOUq5QQS3acx4ud`
-3. Completar `makert = ES`
-4. Completar `fields = items(track(name,album(artists)))`
+2. Completar playlist_id con el id de la playlist conseguido en el paso anterior, en el ejemplo `6kSIoB0kOUq5QQS3acx4ud`
+3. Completar el campo makert con `ES`
+4. Completar el campo fields con `items(track(name,album(artists)))`
 5. En el campo Oauth token, hacer click en **Get Token** y sin selección ninguna casilla de verificación, hacer click en **request token**
 6. Hacer click en **Try it**
 
@@ -76,7 +76,7 @@ Copiar todo el texto y pegarlo en el archivo `musical/tracks.json` borrando lo q
 Debe quedar algo como [esto](https://github.com/yagopajarino/mag-Bingo/blob/main/musical/tracks.json).
 
 Una vez se tenga actualizado `musical/tracks.json` ejecutar lo siguiente
-`python musical/get_songs.py``
+`python musical/get_songs.py`
 que genera un excel con las canciones que se puede usar para control u otras tareas.
 
 ## Creación de cartones musicales
@@ -93,7 +93,7 @@ Los archivos son guardados en `musical/cartones`
 Ejecutar el siguiente comando
 `python musical/songsToTxt.py`
 
-que genera el archivo `musical/canciones.txt`. Abrir el archivo, seleccionar todo el texto del mismo, copiarlo y pegarlo en `musical/scrips.js` como lo indica el archivo.
+que genera el archivo `musical/canciones.txt`. Abrir el archivo, seleccionar todo el texto del mismo, copiarlo y pegarlo en `python musical/scrips.js` como lo indica el archivo.
 
 Para abrir el tablero ejecutar: `open musical/tablero_musical.html`
 
