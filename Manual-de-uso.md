@@ -20,7 +20,7 @@ El tablero se guarda en `numerico/tablero.html`
 
 Se puede abrir ejecutando `open numerico/tablero.html`
 
-## Utilización del bingo numérico
+## Utilización del tablero numérico
 
 El tablero consta de una cuadrilla de los números del 1 al número elegido en la creación, en el ejemplo, 90.
 
