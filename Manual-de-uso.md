@@ -44,7 +44,7 @@ El proceso para la partida musical consta las siguientes etapas:
 
 ## Generación de la playlist
 
-En una cuenta de Spotify, crear una playlist con las canciones elegidas para el juego. En lo que sigue del tutorial utilizaremos esta playlist: https://open.spotify.com/playlist/6kSIoB0kOUq5QQS3acx4ud?si=db50dfd6d04f4ada
+En una cuenta de Spotify, crear una playlist con las canciones elegidas para el juego. En lo que sigue del tutorial utilizaremos esta playlist: https://open.spotify.com/playlist/6kSIoB0kOUq5QQS3acx4ud?si=ae3a87300de141f9&pt=eebbf4bcdd51143b52f3dc7171829887
 
 Es necesario rescatar del link de compartido de la playlist el id de la misma, que se encuentra luego de `playlist/` y antes del `?`, el id del ejemplo es: 6kSIoB0kOUq5QQS3acx4ud
 
